@@ -1,0 +1,978 @@
+{
+  "engine": "BW-PDE-PRISM (Canonical 6-PDE Nonlinear Scientific-ML Neural Operator Benchmark)",
+  "device": "cuda",
+  "total_wall_sec": 1846.24,
+  "pdes": [
+    "1D_Burgers",
+    "1D_KS",
+    "1D_Allen_Cahn",
+    "1D_ARD",
+    "2D_Darcy_Flow",
+    "2D_Navier_Stokes"
+  ],
+  "seeds": [
+    42,
+    100,
+    2026
+  ],
+  "n_models_trained": 144,
+  "macro_6pde": {
+    "BW_PDE_PRISM": {
+      "macro_l2_6pde": 0.00522,
+      "macro_h1_6pde": 0.01603,
+      "macro_2x_sr_l2_6pde": 0.00905,
+      "macro_rollout_l2_5pde": 0.0148,
+      "mean_fit_sec": 22.213
+    },
+    "Abl_NoIntegratingFactor": {
+      "macro_l2_6pde": 0.0103,
+      "macro_h1_6pde": 0.02193,
+      "macro_2x_sr_l2_6pde": 0.01323,
+      "macro_rollout_l2_5pde": 0.04298,
+      "mean_fit_sec": 20.344
+    },
+    "Abl_NoSobolevLoss": {
+      "macro_l2_6pde": 0.00625,
+      "macro_h1_6pde": 0.02281,
+      "macro_2x_sr_l2_6pde": 0.00966,
+      "macro_rollout_l2_5pde": 0.01589,
+      "mean_fit_sec": 18.747
+    },
+    "Vanilla_FNO": {
+      "macro_l2_6pde": 0.00932,
+      "macro_h1_6pde": 0.03008,
+      "macro_2x_sr_l2_6pde": 0.01257,
+      "macro_rollout_l2_5pde": 0.0445,
+      "mean_fit_sec": 16.792
+    },
+    "DeepONet": {
+      "macro_l2_6pde": 0.19276,
+      "macro_h1_6pde": 0.55517,
+      "macro_2x_sr_l2_6pde": 0.19412,
+      "macro_rollout_l2_5pde": 0.2608,
+      "mean_fit_sec": 4.481
+    },
+    "UNet_Grid": {
+      "macro_l2_6pde": 0.02082,
+      "macro_h1_6pde": 0.0826,
+      "macro_2x_sr_l2_6pde": 0.09662,
+      "macro_rollout_l2_5pde": 0.03687,
+      "mean_fit_sec": 14.713
+    },
+    "Spectral_Ridge": {
+      "macro_l2_6pde": 0.1963,
+      "macro_h1_6pde": 0.50932,
+      "macro_2x_sr_l2_6pde": 0.19631,
+      "macro_rollout_l2_5pde": 0.25043,
+      "mean_fit_sec": 0.027
+    },
+    "MLP_Grid": {
+      "macro_l2_6pde": 0.07815,
+      "macro_h1_6pde": 0.50388,
+      "macro_2x_sr_l2_6pde": 0.07921,
+      "macro_rollout_l2_5pde": 0.15138,
+      "mean_fit_sec": 4.098
+    }
+  },
+  "by_pde": {
+    "1D_Burgers": {
+      "BW_PDE_PRISM": {
+        "l2_mean": 0.00319,
+        "l2_std": 0.00022,
+        "h1_mean": 0.01817,
+        "h1_std": 0.00026,
+        "sr2x_l2_mean": 0.00317,
+        "sr2x_l2_std": 0.00022,
+        "rollout_l2_mean": 0.0287,
+        "rollout_l2_std": 0.00142,
+        "mean_fit_sec": 12.921
+      },
+      "Abl_NoIntegratingFactor": {
+        "l2_mean": 0.00475,
+        "l2_std": 0.00037,
+        "h1_mean": 0.02648,
+        "h1_std": 0.00163,
+        "sr2x_l2_mean": 0.00474,
+        "sr2x_l2_std": 0.00038,
+        "rollout_l2_mean": 0.05004,
+        "rollout_l2_std": 0.00388,
+        "mean_fit_sec": 12.02
+      },
+      "Abl_NoSobolevLoss": {
+        "l2_mean": 0.00399,
+        "l2_std": 0.00029,
+        "h1_mean": 0.02628,
+        "h1_std": 0.0013,
+        "sr2x_l2_mean": 0.00398,
+        "sr2x_l2_std": 0.0003,
+        "rollout_l2_mean": 0.03253,
+        "rollout_l2_std": 0.00145,
+        "mean_fit_sec": 10.954
+      },
+      "Vanilla_FNO": {
+        "l2_mean": 0.00644,
+        "l2_std": 0.00036,
+        "h1_mean": 0.03743,
+        "h1_std": 0.00133,
+        "sr2x_l2_mean": 0.00644,
+        "sr2x_l2_std": 0.00036,
+        "rollout_l2_mean": 0.05427,
+        "rollout_l2_std": 0.00113,
+        "mean_fit_sec": 9.228
+      },
+      "DeepONet": {
+        "l2_mean": 0.19946,
+        "l2_std": 0.00073,
+        "h1_mean": 0.55627,
+        "h1_std": 0.00052,
+        "sr2x_l2_mean": 0.20045,
+        "sr2x_l2_std": 0.00093,
+        "rollout_l2_mean": 0.30914,
+        "rollout_l2_std": 0.00195,
+        "mean_fit_sec": 3.558
+      },
+      "UNet_Grid": {
+        "l2_mean": 0.00844,
+        "l2_std": 0.00066,
+        "h1_mean": 0.06895,
+        "h1_std": 0.00345,
+        "sr2x_l2_mean": 0.11944,
+        "sr2x_l2_std": 0.00019,
+        "rollout_l2_mean": 0.04421,
+        "rollout_l2_std": 0.00112,
+        "mean_fit_sec": 41.188
+      },
+      "Spectral_Ridge": {
+        "l2_mean": 0.22415,
+        "l2_std": 0.0,
+        "h1_mean": 0.54921,
+        "h1_std": 0.0,
+        "sr2x_l2_mean": 0.22415,
+        "sr2x_l2_std": 0.0,
+        "rollout_l2_mean": 0.43282,
+        "rollout_l2_std": 0.0,
+        "mean_fit_sec": 0.042
+      },
+      "MLP_Grid": {
+        "l2_mean": 0.10253,
+        "l2_std": 0.0008,
+        "h1_mean": 0.67359,
+        "h1_std": 0.0043,
+        "sr2x_l2_mean": 0.10102,
+        "sr2x_l2_std": 0.00082,
+        "rollout_l2_mean": 0.20503,
+        "rollout_l2_std": 0.00157,
+        "mean_fit_sec": 11.826
+      }
+    },
+    "1D_KS": {
+      "BW_PDE_PRISM": {
+        "l2_mean": 0.00071,
+        "l2_std": 6e-05,
+        "h1_mean": 0.0033,
+        "h1_std": 0.00116,
+        "sr2x_l2_mean": 0.00071,
+        "sr2x_l2_std": 6e-05,
+        "rollout_l2_mean": 0.00427,
+        "rollout_l2_std": 0.00028,
+        "mean_fit_sec": 61.517
+      },
+      "Abl_NoIntegratingFactor": {
+        "l2_mean": 0.00276,
+        "l2_std": 8e-05,
+        "h1_mean": 0.00894,
+        "h1_std": 0.00244,
+        "sr2x_l2_mean": 0.00276,
+        "sr2x_l2_std": 8e-05,
+        "rollout_l2_mean": 0.02148,
+        "rollout_l2_std": 0.00068,
+        "mean_fit_sec": 52.763
+      },
+      "Abl_NoSobolevLoss": {
+        "l2_mean": 0.00072,
+        "l2_std": 4e-05,
+        "h1_mean": 0.00333,
+        "h1_std": 0.0008,
+        "sr2x_l2_mean": 0.00072,
+        "sr2x_l2_std": 4e-05,
+        "rollout_l2_mean": 0.00412,
+        "rollout_l2_std": 0.00019,
+        "mean_fit_sec": 45.143
+      },
+      "Vanilla_FNO": {
+        "l2_mean": 0.00374,
+        "l2_std": 0.00028,
+        "h1_mean": 0.01155,
+        "h1_std": 0.00087,
+        "sr2x_l2_mean": 0.00374,
+        "sr2x_l2_std": 0.00028,
+        "rollout_l2_mean": 0.02181,
+        "rollout_l2_std": 0.00167,
+        "mean_fit_sec": 43.461
+      },
+      "DeepONet": {
+        "l2_mean": 0.23931,
+        "l2_std": 0.00119,
+        "h1_mean": 0.61638,
+        "h1_std": 0.00212,
+        "sr2x_l2_mean": 0.24,
+        "sr2x_l2_std": 0.00123,
+        "rollout_l2_mean": 0.30788,
+        "rollout_l2_std": 0.00145,
+        "mean_fit_sec": 5.488
+      },
+      "UNet_Grid": {
+        "l2_mean": 0.00381,
+        "l2_std": 0.00067,
+        "h1_mean": 0.01699,
+        "h1_std": 0.00202,
+        "sr2x_l2_mean": 0.04067,
+        "sr2x_l2_std": 0.00165,
+        "rollout_l2_mean": 0.01173,
+        "rollout_l2_std": 0.00234,
+        "mean_fit_sec": 8.494
+      },
+      "Spectral_Ridge": {
+        "l2_mean": 0.11119,
+        "l2_std": 0.0,
+        "h1_mean": 0.324,
+        "h1_std": 0.0,
+        "sr2x_l2_mean": 0.11119,
+        "sr2x_l2_std": 0.0,
+        "rollout_l2_mean": 0.26191,
+        "rollout_l2_std": 0.0,
+        "mean_fit_sec": 0.007
+      },
+      "MLP_Grid": {
+        "l2_mean": 0.05646,
+        "l2_std": 0.00046,
+        "h1_mean": 0.42775,
+        "h1_std": 0.00298,
+        "sr2x_l2_mean": 0.05531,
+        "sr2x_l2_std": 0.00047,
+        "rollout_l2_mean": 0.12913,
+        "rollout_l2_std": 0.00032,
+        "mean_fit_sec": 2.014
+      }
+    },
+    "1D_Allen_Cahn": {
+      "BW_PDE_PRISM": {
+        "l2_mean": 0.00206,
+        "l2_std": 7e-05,
+        "h1_mean": 0.01979,
+        "h1_std": 0.00024,
+        "sr2x_l2_mean": 0.00197,
+        "sr2x_l2_std": 7e-05,
+        "rollout_l2_mean": 0.03304,
+        "rollout_l2_std": 0.0008,
+        "mean_fit_sec": 10.741
+      },
+      "Abl_NoIntegratingFactor": {
+        "l2_mean": 0.00336,
+        "l2_std": 0.00048,
+        "h1_mean": 0.02187,
+        "h1_std": 0.00053,
+        "sr2x_l2_mean": 0.0033,
+        "sr2x_l2_std": 0.00049,
+        "rollout_l2_mean": 0.04852,
+        "rollout_l2_std": 0.00157,
+        "mean_fit_sec": 11.244
+      },
+      "Abl_NoSobolevLoss": {
+        "l2_mean": 0.00246,
+        "l2_std": 5e-05,
+        "h1_mean": 0.02367,
+        "h1_std": 0.00025,
+        "sr2x_l2_mean": 0.00238,
+        "sr2x_l2_std": 6e-05,
+        "rollout_l2_mean": 0.03407,
+        "rollout_l2_std": 8e-05,
+        "mean_fit_sec": 9.453
+      },
+      "Vanilla_FNO": {
+        "l2_mean": 0.00398,
+        "l2_std": 0.00035,
+        "h1_mean": 0.02716,
+        "h1_std": 0.00238,
+        "sr2x_l2_mean": 0.00393,
+        "sr2x_l2_std": 0.00035,
+        "rollout_l2_mean": 0.04957,
+        "rollout_l2_std": 0.00152,
+        "mean_fit_sec": 8.439
+      },
+      "DeepONet": {
+        "l2_mean": 0.18965,
+        "l2_std": 0.00132,
+        "h1_mean": 0.54432,
+        "h1_std": 0.00162,
+        "sr2x_l2_mean": 0.19064,
+        "sr2x_l2_std": 0.00122,
+        "rollout_l2_mean": 0.21159,
+        "rollout_l2_std": 0.0046,
+        "mean_fit_sec": 3.27
+      },
+      "UNet_Grid": {
+        "l2_mean": 0.00343,
+        "l2_std": 9e-05,
+        "h1_mean": 0.02653,
+        "h1_std": 0.00355,
+        "sr2x_l2_mean": 0.01883,
+        "sr2x_l2_std": 0.00363,
+        "rollout_l2_mean": 0.00574,
+        "rollout_l2_std": 0.00054,
+        "mean_fit_sec": 10.995
+      },
+      "Spectral_Ridge": {
+        "l2_mean": 0.11097,
+        "l2_std": 0.0,
+        "h1_mean": 0.35595,
+        "h1_std": 0.0,
+        "sr2x_l2_mean": 0.11097,
+        "sr2x_l2_std": 0.0,
+        "rollout_l2_mean": 0.21637,
+        "rollout_l2_std": 0.0,
+        "mean_fit_sec": 0.013
+      },
+      "MLP_Grid": {
+        "l2_mean": 0.07412,
+        "l2_std": 0.00075,
+        "h1_mean": 0.55483,
+        "h1_std": 0.00725,
+        "sr2x_l2_mean": 0.07288,
+        "sr2x_l2_std": 0.00084,
+        "rollout_l2_mean": 0.1203,
+        "rollout_l2_std": 0.00035,
+        "mean_fit_sec": 2.599
+      }
+    },
+    "1D_ARD": {
+      "BW_PDE_PRISM": {
+        "l2_mean": 0.00034,
+        "l2_std": 3e-05,
+        "h1_mean": 0.01413,
+        "h1_std": 0.00338,
+        "sr2x_l2_mean": 0.00033,
+        "sr2x_l2_std": 3e-05,
+        "rollout_l2_mean": 0.00404,
+        "rollout_l2_std": 0.00016,
+        "mean_fit_sec": 10.943
+      },
+      "Abl_NoIntegratingFactor": {
+        "l2_mean": 0.00468,
+        "l2_std": 0.00041,
+        "h1_mean": 0.01521,
+        "h1_std": 0.0033,
+        "sr2x_l2_mean": 0.00468,
+        "sr2x_l2_std": 0.00041,
+        "rollout_l2_mean": 0.06989,
+        "rollout_l2_std": 0.00013,
+        "mean_fit_sec": 10.155
+      },
+      "Abl_NoSobolevLoss": {
+        "l2_mean": 0.00034,
+        "l2_std": 2e-05,
+        "h1_mean": 0.01532,
+        "h1_std": 0.0032,
+        "sr2x_l2_mean": 0.00033,
+        "sr2x_l2_std": 2e-05,
+        "rollout_l2_mean": 0.00437,
+        "rollout_l2_std": 0.0005,
+        "mean_fit_sec": 11.345
+      },
+      "Vanilla_FNO": {
+        "l2_mean": 0.00307,
+        "l2_std": 0.00096,
+        "h1_mean": 0.0212,
+        "h1_std": 0.0014,
+        "sr2x_l2_mean": 0.00307,
+        "sr2x_l2_std": 0.00096,
+        "rollout_l2_mean": 0.06997,
+        "rollout_l2_std": 0.00052,
+        "mean_fit_sec": 8.758
+      },
+      "DeepONet": {
+        "l2_mean": 0.05861,
+        "l2_std": 8e-05,
+        "h1_mean": 0.5242,
+        "h1_std": 0.00039,
+        "sr2x_l2_mean": 0.05879,
+        "sr2x_l2_std": 8e-05,
+        "rollout_l2_mean": 0.09116,
+        "rollout_l2_std": 0.00219,
+        "mean_fit_sec": 3.248
+      },
+      "UNet_Grid": {
+        "l2_mean": 0.00201,
+        "l2_std": 0.00041,
+        "h1_mean": 0.04868,
+        "h1_std": 0.01145,
+        "sr2x_l2_mean": 0.02623,
+        "sr2x_l2_std": 0.00167,
+        "rollout_l2_mean": 0.00315,
+        "rollout_l2_std": 0.00042,
+        "mean_fit_sec": 8.034
+      },
+      "Spectral_Ridge": {
+        "l2_mean": 0.09596,
+        "l2_std": 0.0,
+        "h1_mean": 0.57112,
+        "h1_std": 0.0,
+        "sr2x_l2_mean": 0.09596,
+        "sr2x_l2_std": 0.0,
+        "rollout_l2_mean": 0.1433,
+        "rollout_l2_std": 0.0,
+        "mean_fit_sec": 0.011
+      },
+      "MLP_Grid": {
+        "l2_mean": 0.02119,
+        "l2_std": 0.00012,
+        "h1_mean": 0.49439,
+        "h1_std": 0.00687,
+        "sr2x_l2_mean": 0.02105,
+        "sr2x_l2_std": 0.00012,
+        "rollout_l2_mean": 0.06461,
+        "rollout_l2_std": 0.0017,
+        "mean_fit_sec": 2.046
+      }
+    },
+    "2D_Darcy_Flow": {
+      "BW_PDE_PRISM": {
+        "l2_mean": 0.02298,
+        "l2_std": 0.00189,
+        "h1_mean": 0.03615,
+        "h1_std": 0.00259,
+        "sr2x_l2_mean": 0.04459,
+        "sr2x_l2_std": 0.00103,
+        "rollout_l2_mean": null,
+        "rollout_l2_std": null,
+        "mean_fit_sec": 19.408
+      },
+      "Abl_NoIntegratingFactor": {
+        "l2_mean": 0.03902,
+        "l2_std": 0.0107,
+        "h1_mean": 0.04644,
+        "h1_std": 0.00605,
+        "sr2x_l2_mean": 0.05595,
+        "sr2x_l2_std": 0.00862,
+        "rollout_l2_mean": null,
+        "rollout_l2_std": null,
+        "mean_fit_sec": 17.329
+      },
+      "Abl_NoSobolevLoss": {
+        "l2_mean": 0.02767,
+        "l2_std": 0.00388,
+        "h1_mean": 0.06218,
+        "h1_std": 0.00252,
+        "sr2x_l2_mean": 0.04678,
+        "sr2x_l2_std": 0.00276,
+        "rollout_l2_mean": null,
+        "rollout_l2_std": null,
+        "mean_fit_sec": 17.532
+      },
+      "Vanilla_FNO": {
+        "l2_mean": 0.02997,
+        "l2_std": 0.00595,
+        "h1_mean": 0.06474,
+        "h1_std": 0.00434,
+        "sr2x_l2_mean": 0.04883,
+        "sr2x_l2_std": 0.00418,
+        "rollout_l2_mean": null,
+        "rollout_l2_std": null,
+        "mean_fit_sec": 15.183
+      },
+      "DeepONet": {
+        "l2_mean": 0.09608,
+        "l2_std": 0.00392,
+        "h1_mean": 0.39671,
+        "h1_std": 0.02388,
+        "sr2x_l2_mean": 0.10249,
+        "sr2x_l2_std": 0.00337,
+        "rollout_l2_mean": null,
+        "rollout_l2_std": null,
+        "mean_fit_sec": 5.037
+      },
+      "UNet_Grid": {
+        "l2_mean": 0.0492,
+        "l2_std": 0.00132,
+        "h1_mean": 0.15826,
+        "h1_std": 0.01055,
+        "sr2x_l2_mean": 0.29273,
+        "sr2x_l2_std": 0.05068,
+        "rollout_l2_mean": null,
+        "rollout_l2_std": null,
+        "mean_fit_sec": 9.146
+      },
+      "Spectral_Ridge": {
+        "l2_mean": 0.50579,
+        "l2_std": 0.0,
+        "h1_mean": 0.99234,
+        "h1_std": 0.0,
+        "sr2x_l2_mean": 0.5058,
+        "sr2x_l2_std": 0.0,
+        "rollout_l2_mean": null,
+        "rollout_l2_std": null,
+        "mean_fit_sec": 0.045
+      },
+      "MLP_Grid": {
+        "l2_mean": 0.03914,
+        "l2_std": 0.00138,
+        "h1_mean": 0.2404,
+        "h1_std": 0.0401,
+        "sr2x_l2_mean": 0.05319,
+        "sr2x_l2_std": 0.00052,
+        "rollout_l2_mean": null,
+        "rollout_l2_std": null,
+        "mean_fit_sec": 2.919
+      }
+    },
+    "2D_Navier_Stokes": {
+      "BW_PDE_PRISM": {
+        "l2_mean": 0.00203,
+        "l2_std": 7e-05,
+        "h1_mean": 0.00462,
+        "h1_std": 0.0001,
+        "sr2x_l2_mean": 0.00354,
+        "sr2x_l2_std": 6e-05,
+        "rollout_l2_mean": 0.00393,
+        "rollout_l2_std": 0.00015,
+        "mean_fit_sec": 17.746
+      },
+      "Abl_NoIntegratingFactor": {
+        "l2_mean": 0.00724,
+        "l2_std": 0.00037,
+        "h1_mean": 0.01265,
+        "h1_std": 0.00071,
+        "sr2x_l2_mean": 0.00797,
+        "sr2x_l2_std": 0.0004,
+        "rollout_l2_mean": 0.02496,
+        "rollout_l2_std": 0.00198,
+        "mean_fit_sec": 18.554
+      },
+      "Abl_NoSobolevLoss": {
+        "l2_mean": 0.00233,
+        "l2_std": 0.00011,
+        "h1_mean": 0.00606,
+        "h1_std": 0.00033,
+        "sr2x_l2_mean": 0.00374,
+        "sr2x_l2_std": 0.00012,
+        "rollout_l2_mean": 0.00438,
+        "rollout_l2_std": 0.00018,
+        "mean_fit_sec": 18.058
+      },
+      "Vanilla_FNO": {
+        "l2_mean": 0.00874,
+        "l2_std": 0.00074,
+        "h1_mean": 0.01842,
+        "h1_std": 0.0022,
+        "sr2x_l2_mean": 0.00941,
+        "sr2x_l2_std": 0.00076,
+        "rollout_l2_mean": 0.02686,
+        "rollout_l2_std": 0.00189,
+        "mean_fit_sec": 15.685
+      },
+      "DeepONet": {
+        "l2_mean": 0.37344,
+        "l2_std": 0.00636,
+        "h1_mean": 0.69316,
+        "h1_std": 0.01258,
+        "sr2x_l2_mean": 0.37232,
+        "sr2x_l2_std": 0.00631,
+        "rollout_l2_mean": 0.38422,
+        "rollout_l2_std": 0.00489,
+        "mean_fit_sec": 6.284
+      },
+      "UNet_Grid": {
+        "l2_mean": 0.05804,
+        "l2_std": 0.0131,
+        "h1_mean": 0.1762,
+        "h1_std": 0.01814,
+        "sr2x_l2_mean": 0.08182,
+        "sr2x_l2_std": 0.00459,
+        "rollout_l2_mean": 0.1195,
+        "rollout_l2_std": 0.02619,
+        "mean_fit_sec": 10.421
+      },
+      "Spectral_Ridge": {
+        "l2_mean": 0.12977,
+        "l2_std": 0.0,
+        "h1_mean": 0.26328,
+        "h1_std": 0.0,
+        "sr2x_l2_mean": 0.12977,
+        "sr2x_l2_std": 0.0,
+        "rollout_l2_mean": 0.19775,
+        "rollout_l2_std": 0.0,
+        "mean_fit_sec": 0.047
+      },
+      "MLP_Grid": {
+        "l2_mean": 0.17548,
+        "l2_std": 0.00386,
+        "h1_mean": 0.63234,
+        "h1_std": 0.00671,
+        "sr2x_l2_mean": 0.17181,
+        "sr2x_l2_std": 0.00425,
+        "rollout_l2_mean": 0.23781,
+        "rollout_l2_std": 0.00508,
+        "mean_fit_sec": 3.186
+      }
+    }
+  },
+  "paired_wilcoxon_600_test_fields": {
+    "Abl_NoIntegratingFactor": {
+      "W": 557,
+      "T": 0,
+      "L": 43,
+      "mean_delta": -0.003573,
+      "p_two_sided": 0.0
+    },
+    "Abl_NoSobolevLoss": {
+      "W": 519,
+      "T": 0,
+      "L": 81,
+      "mean_delta": -0.001602,
+      "p_two_sided": 0.0
+    },
+    "Vanilla_FNO": {
+      "W": 566,
+      "T": 0,
+      "L": 34,
+      "mean_delta": -0.003473,
+      "p_two_sided": 0.0
+    },
+    "DeepONet": {
+      "W": 600,
+      "T": 0,
+      "L": 0,
+      "mean_delta": -0.186251,
+      "p_two_sided": 0.0
+    },
+    "UNet_Grid": {
+      "W": 594,
+      "T": 0,
+      "L": 6,
+      "mean_delta": -0.014866,
+      "p_two_sided": 0.0
+    },
+    "Spectral_Ridge": {
+      "W": 600,
+      "T": 0,
+      "L": 0,
+      "mean_delta": -0.191433,
+      "p_two_sided": 0.0
+    },
+    "MLP_Grid": {
+      "W": 598,
+      "T": 0,
+      "L": 2,
+      "mean_delta": -0.073157,
+      "p_two_sided": 0.0
+    }
+  },
+  "paired_wilcoxon_by_pde_100_fields": {
+    "1D_Burgers": {
+      "Abl_NoIntegratingFactor": {
+        "W": 90,
+        "T": 0,
+        "L": 10,
+        "mean_delta": -0.000991,
+        "p_two_sided": 2.8141624772680396e-13
+      },
+      "Abl_NoSobolevLoss": {
+        "W": 93,
+        "T": 0,
+        "L": 7,
+        "mean_delta": -0.000892,
+        "p_two_sided": 4.235261615664844e-16
+      },
+      "Vanilla_FNO": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.002814,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "DeepONet": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.195271,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "UNet_Grid": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.004489,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "Spectral_Ridge": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.220784,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "MLP_Grid": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.099059,
+        "p_two_sided": 3.896556698161695e-18
+      }
+    },
+    "1D_KS": {
+      "Abl_NoIntegratingFactor": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.002114,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "Abl_NoSobolevLoss": {
+        "W": 59,
+        "T": 0,
+        "L": 41,
+        "mean_delta": -1.4e-05,
+        "p_two_sided": 0.08811813592910767
+      },
+      "Vanilla_FNO": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.002914,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "DeepONet": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.239692,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "UNet_Grid": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.002324,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "Spectral_Ridge": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.110456,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "MLP_Grid": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.056018,
+        "p_two_sided": 3.896556698161695e-18
+      }
+    },
+    "1D_Allen_Cahn": {
+      "Abl_NoIntegratingFactor": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.001494,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "Abl_NoSobolevLoss": {
+        "W": 98,
+        "T": 0,
+        "L": 2,
+        "mean_delta": -0.000404,
+        "p_two_sided": 1.1485129835696647e-17
+      },
+      "Vanilla_FNO": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.002075,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "DeepONet": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.186207,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "UNet_Grid": {
+        "W": 97,
+        "T": 0,
+        "L": 3,
+        "mean_delta": -0.001328,
+        "p_two_sided": 7.559699571073176e-17
+      },
+      "Spectral_Ridge": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.108969,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "MLP_Grid": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.071431,
+        "p_two_sided": 3.896556698161695e-18
+      }
+    },
+    "1D_ARD": {
+      "Abl_NoIntegratingFactor": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.004315,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "Abl_NoSobolevLoss": {
+        "W": 85,
+        "T": 0,
+        "L": 15,
+        "mean_delta": -4e-05,
+        "p_two_sided": 5.699531992198192e-12
+      },
+      "Vanilla_FNO": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.002553,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "DeepONet": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.058358,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "UNet_Grid": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.001913,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "Spectral_Ridge": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.095638,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "MLP_Grid": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.020751,
+        "p_two_sided": 3.896556698161695e-18
+      }
+    },
+    "2D_Darcy_Flow": {
+      "Abl_NoIntegratingFactor": {
+        "W": 67,
+        "T": 0,
+        "L": 33,
+        "mean_delta": -0.00698,
+        "p_two_sided": 3.9463131429329223e-07
+      },
+      "Abl_NoSobolevLoss": {
+        "W": 86,
+        "T": 0,
+        "L": 14,
+        "mean_delta": -0.007926,
+        "p_two_sided": 7.199357382220873e-15
+      },
+      "Vanilla_FNO": {
+        "W": 66,
+        "T": 0,
+        "L": 34,
+        "mean_delta": -0.003004,
+        "p_two_sided": 6.845859752502292e-05
+      },
+      "DeepONet": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.073677,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "UNet_Grid": {
+        "W": 97,
+        "T": 0,
+        "L": 3,
+        "mean_delta": -0.02763,
+        "p_two_sided": 5.112823218524965e-18
+      },
+      "Spectral_Ridge": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.484939,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "MLP_Grid": {
+        "W": 98,
+        "T": 0,
+        "L": 2,
+        "mean_delta": -0.019651,
+        "p_two_sided": 4.531867804549372e-18
+      }
+    },
+    "2D_Navier_Stokes": {
+      "Abl_NoIntegratingFactor": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.005542,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "Abl_NoSobolevLoss": {
+        "W": 98,
+        "T": 0,
+        "L": 2,
+        "mean_delta": -0.000336,
+        "p_two_sided": 5.112823218524965e-18
+      },
+      "Vanilla_FNO": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.007475,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "DeepONet": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.364303,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "UNet_Grid": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.051509,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "Spectral_Ridge": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.127812,
+        "p_two_sided": 3.896556698161695e-18
+      },
+      "MLP_Grid": {
+        "W": 100,
+        "T": 0,
+        "L": 0,
+        "mean_delta": -0.172031,
+        "p_two_sided": 3.896556698161695e-18
+      }
+    }
+  }
+}

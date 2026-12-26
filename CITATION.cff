@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use BW-PDE-PRISM in your research, please cite this work."
+title: "BW-PDE-PRISM: Von Neumann Contractive Spectral Integrating-Factor Splits and Fourier-Sobolev Neural Operators Across Six Canonical Nonlinear PDEs"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd (https://bespokeworks.ai), Birmingham, United Kingdom"
+date-released: "2026-12-26"
+version: "1.0.0"
+license: "Apache-2.0"
+repository-code: "https://github.com/c1theo/BW-PDE-PRISM"
+url: "https://bespokeworks.ai"

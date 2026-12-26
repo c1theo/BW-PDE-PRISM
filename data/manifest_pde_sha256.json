@@ -1,0 +1,142 @@
+{
+  "1D_Burgers": {
+    "file": "data/1D_Burgers.npz",
+    "bytes": 846891,
+    "sha256": "97545f4a57858abfcd6b4b7b80d8f049889ed82d844264db9c427e90d8497713",
+    "x_train_shape": [
+      240,
+      128
+    ],
+    "x_val_shape": [
+      60,
+      128
+    ],
+    "x_test_shape": [
+      100,
+      128
+    ],
+    "x_test_2x_shape": [
+      100,
+      256
+    ],
+    "has_rollout": true
+  },
+  "1D_KS": {
+    "file": "data/1D_KS.npz",
+    "bytes": 848279,
+    "sha256": "4d43adce1dd391b37ef140c9c30b94a7b73ff03dad0002f71c49de89294c3f0e",
+    "x_train_shape": [
+      240,
+      128
+    ],
+    "x_val_shape": [
+      60,
+      128
+    ],
+    "x_test_shape": [
+      100,
+      128
+    ],
+    "x_test_2x_shape": [
+      100,
+      256
+    ],
+    "has_rollout": true
+  },
+  "1D_Allen_Cahn": {
+    "file": "data/1D_Allen_Cahn.npz",
+    "bytes": 848977,
+    "sha256": "d23177d5e064df37bd635effcf35cc9fc1c1fa5ec84164624c64fe4471814fdc",
+    "x_train_shape": [
+      240,
+      128
+    ],
+    "x_val_shape": [
+      60,
+      128
+    ],
+    "x_test_shape": [
+      100,
+      128
+    ],
+    "x_test_2x_shape": [
+      100,
+      256
+    ],
+    "has_rollout": true
+  },
+  "1D_ARD": {
+    "file": "data/1D_ARD.npz",
+    "bytes": 810811,
+    "sha256": "d288452a7197d93f18bccb1700ec68efdb40b579889002d29cf0e2f57ec91732",
+    "x_train_shape": [
+      240,
+      128
+    ],
+    "x_val_shape": [
+      60,
+      128
+    ],
+    "x_test_shape": [
+      100,
+      128
+    ],
+    "x_test_2x_shape": [
+      100,
+      256
+    ],
+    "has_rollout": true
+  },
+  "2D_Darcy_Flow": {
+    "file": "data/2D_Darcy_Flow.npz",
+    "bytes": 5768437,
+    "sha256": "9fa06edef1638b6fd973475ffa1582a2e3cc2233deefd3a6bac79132869ed83a",
+    "x_train_shape": [
+      240,
+      32,
+      32
+    ],
+    "x_val_shape": [
+      60,
+      32,
+      32
+    ],
+    "x_test_shape": [
+      100,
+      32,
+      32
+    ],
+    "x_test_2x_shape": [
+      100,
+      64,
+      64
+    ],
+    "has_rollout": false
+  },
+  "2D_Navier_Stokes": {
+    "file": "data/2D_Navier_Stokes.npz",
+    "bytes": 7916311,
+    "sha256": "ad8dd17c751fe6844db8c923204f8dd053cc3712dad2dbdfd9280a8efc4810df",
+    "x_train_shape": [
+      240,
+      32,
+      32
+    ],
+    "x_val_shape": [
+      60,
+      32,
+      32
+    ],
+    "x_test_shape": [
+      100,
+      32,
+      32
+    ],
+    "x_test_2x_shape": [
+      100,
+      64,
+      64
+    ],
+    "has_rollout": true
+  }
+}
